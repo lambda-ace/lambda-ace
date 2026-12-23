@@ -47,6 +47,8 @@ My main portfolio project is [ClaimDesk](https://github.com/lambda-ace/claim-des
 
 ### AI-assisted development
 
+ClaimDesk was developed through a human-directed, AI-assisted workflow. I used GitHub Copilot, Claude, Gemini and ChatGPT to support research, requirements analysis and planning, architecture discussions, code generation and refinement, debugging, testing and documentation. I defined the requirements and technical direction, made product and architecture decisions, guided implementation, and evaluated the resulting work through inspection and testing. ClaimDesk itself is not an AI-powered application.
+
 - GitHub Copilot
 - Claude
 - Gemini
