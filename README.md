@@ -1,4 +1,4 @@
-# Hi, I'm Lambda Ace
+# Hi, I'm Hocine
 
 Self-taught developer building practical apps and games | Python, FastAPI, React & TypeScript
 
